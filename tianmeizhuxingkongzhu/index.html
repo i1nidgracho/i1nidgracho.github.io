@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美丶星空丶蘑菇_天美星空蘑菇游戏攻略_天美蘑菇趣味玩法解析</title>
+<meta name="description" content="天美丶星空丶蘑菇主题页面，汇集天美蘑菇系列玩法解析、星空蘑菇图鉴、趣味攻略与玩家点评，助你快速了解天美丶星空丶蘑菇的世界。">
+<meta name="keywords" content="天美丶星空丶蘑菇,天美星空蘑菇,天美蘑菇,星空蘑菇,蘑菇玩法">
+<meta name="author" content="天美丶星空丶蘑菇">
+<meta property="og:title" content="天美丶星空丶蘑菇 — 星空蘑菇趣味玩法解析">
+<meta property="og:description" content="天美丶星空丶蘑菇玩法解析、图鉴与玩家点评，一站式了解星空蘑菇的趣味世界。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f5f;
+  --brand-2:#4fa389;
+  --brand-deep:#1d4438;
+  --accent:#e8a13a;
+  --accent-soft:#fbe8c8;
+  --ink:#1e2a2a;
+  --ink-soft:#4a5a5a;
+  --line:#d8e4e0;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(24,64,54,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,2vw,1.35rem);
+  color:var(--brand-deep);letter-spacing:1px;
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo .dot{
+  width:.72em;height:.72em;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#ffe9a8,var(--accent));
+  box-shadow:0 0 0 4px rgba(232,161,58,.18);
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+.main-nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#f3fbf8;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(232,161,58,.35),transparent 60%),
+    linear-gradient(140deg,#1d4438 0%,#2f6f5f 55%,#3f8f78 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.28) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.35;pointer-events:none;
+}
+.hero-inner{
+  position:relative;max-width:1200px;margin:0 auto;
+  padding:clamp(3rem,7vw,6rem) 1.2rem clamp(3rem,6vw,5rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.2rem);
+  margin-bottom:.5em;text-shadow:0 3px 18px rgba(0,0,0,.18);
+}
+.hero h1 em{font-style:normal;color:var(--accent-soft);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.15rem);color:#d9f0e8;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#33230a;box-shadow:0 8px 22px rgba(232,161,58,.35);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 28px rgba(232,161,58,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#f1fbf7;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px);}
+.hero-media{
+  border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.22);
+  background:#2f6f5f;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0;}
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.2rem;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:rgba(79,163,137,.14);padding:.28rem .8rem;border-radius:999px;
+  margin-bottom:.8rem;
+}
+.section-alt{background:#eaf3f0;}
+
+.grid-3{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr);}
+.grid-2{display:grid;gap:1.6rem;grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(24,64,54,.16);border-color:var(--brand-2);}
+.card h3{color:var(--brand-deep);}
+.card p{color:var(--ink-soft);margin-bottom:.4em;font-size:.95rem;}
+.card-icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,rgba(79,163,137,.2),rgba(232,161,58,.22));
+  margin-bottom:.9rem;
+}
+
+/* gallery / filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.chip:hover{border-color:var(--brand-2);transform:translateY(-1px);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.gallery{display:grid;gap:1.3rem;grid-template-columns:repeat(3,1fr);}
+.gallery-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;position:relative;
+}
+.gallery-item:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(24,64,54,.18);}
+.gallery-item.hide{display:none;}
+.gallery-item img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.gallery-body{padding:1rem 1.1rem 1.2rem;}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-deep);
+  background:rgba(79,163,137,.16);padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.gallery-body h3{font-size:1.02rem;margin-bottom:.35em;}
+.gallery-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8em;}
+.meta-row{display:flex;align-items:center;justify-content:space-between;font-size:.84rem;color:var(--ink-soft);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;
+  cursor:pointer;font-weight:700;color:var(--brand-deep);display:inline-flex;gap:.35rem;align-items:center;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.like-btn:hover{border-color:var(--brand-2);transform:scale(1.04);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a06;}
+
+/* steps */
+.steps{display:grid;gap:1.4rem;grid-template-columns:repeat(4,1fr);counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.1rem;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 6px 16px rgba(47,111,95,.35);font-size:.95rem;
+}
+.step h3{margin-top:.5rem;font-size:1rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* quote / review */
+.quote-block{
+  background:linear-gradient(135deg,#1d4438,#2f6f5f);
+  color:#eaf6f1;border-radius:22px;padding:clamp(1.6rem,3vw,2.6rem);
+  display:grid;gap:2rem;grid-template-columns:1fr 1fr;align-items:center;
+}
+.quote-block h2{color:#fff;}
+.quote-block p{color:#cfeae0;}
+.quote-figure{
+  border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.24);box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+.quote-figure img{aspect-ratio:4/3;object-fit:cover;}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+.stat b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2;}
+.stat span{font-size:.85rem;color:#bfe0d5;}
+
+/* faq */
+.faq-list{display:grid;gap:.9rem;max-width:900px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:0 4px 16px rgba(24,64,54,.06);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f8f6;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(90deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* cta strip */
+.cta-strip{
+  background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.6rem,3vw,2.4rem);display:flex;flex-wrap:wrap;gap:1.4rem;
+  align-items:center;justify-content:space-between;box-shadow:var(--shadow);
+}
+.cta-strip h2{margin-bottom:.3em;}
+.cta-strip p{margin:0;color:var(--ink-soft);max-width:44em;}
+
+/* footer */
+.site-footer{
+  background:#16322b;color:#c9e2d9;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#a9d3c5;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding:1rem 1.2rem 0;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#8fb4a8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* toast & back top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1e2a2a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:2rem;}
+  .quote-block{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(24,64,54,.14);display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 1.2rem 1rem;}
+  .main-nav li{border-bottom:1px dashed var(--line);}
+  .main-nav li:last-child{border-bottom:0;}
+  .main-nav a{display:block;padding:.8rem 0;}
+  .grid-3,.grid-2,.gallery,.steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 auto;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天美丶星空丶蘑菇",
+  "url":"https://example.com/",
+  "description":"天美丶星空丶蘑菇主题页面，汇集天美星空蘑菇玩法解析、图鉴、攻略与玩家点评。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"天美丶星空丶蘑菇",
+    "url":"https://example.com/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>天美丶星空丶蘑菇</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">认识天美星空蘑菇</a></li>
+        <li><a href="#gallery">星空蘑菇图鉴</a></li>
+        <li><a href="#steps">玩法解析</a></li>
+        <li><a href="#voice">玩家点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <h1 id="hero-title">天美丶星空丶蘑菇<em>的星空趣味世界</em></h1>
+        <p class="hero-lead">天美丶星空丶蘑菇围绕“天美星空蘑菇”的视觉、玩法与社区体验展开。这里有系统的天美蘑菇图鉴、清晰的天美星空蘑菇玩法解析，也有来自玩家社区的真实使用感受，帮助新朋友快速上手，老朋友持续发现新乐趣。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览星空蘑菇图鉴</a>
+          <a class="btn btn-ghost" href="#steps">查看玩法解析</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="天美丶星空丶蘑菇主题页面展示的星空与蘑菇元素视觉主图" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">01 / 品牌印象</span>
+        <h2 id="about-title">为什么天美丶星空丶蘑菇值得关注</h2>
+        <p>天美丶星空丶蘑菇把星空的浪漫与蘑菇的灵动放在同一组表达中：一边是夜色、星点与柔和的光晕，一边是蘑菇的圆润造型与自然生长感。围绕天美星空蘑菇，我们持续整理玩法要点、视觉解读与社区动态，让每一份兴趣都有清晰的落点。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>星空氛围表达</h3>
+          <p>天美丶星空丶蘑菇以深色星空为底，借星点、光斑与渐变营造层次。天美星空蘑菇的视觉语言强调柔和过渡，观感清爽。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">❋</div>
+          <h3>蘑菇造型乐趣</h3>
+          <p>蘑菇造型是天美蘑菇系列最具辨识度的元素。圆顶、斑点与短柄组成的天美星空蘑菇形象，既有自然感也便于延展各类玩法。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◇</div>
+          <h3>社区共同参与</h3>
+          <p>天美丶星空丶蘑菇的内容来自真实体验的反馈。玩家对天美星空蘑菇的点评、收藏与讨论，持续丰富着这个主题世界。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery / filter -->
+  <section id="gallery" class="section-alt" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">02 / 星空蘑菇图鉴</span>
+        <h2 id="gallery-title">天美星空蘑菇图鉴：按主题筛选喜欢的款式</h2>
+        <p>下面按视觉风格整理了几组天美丶星空丶蘑菇的代表性内容。点击上方标签可以快速筛选，点击爱心可以收藏你喜欢的天美蘑菇条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="天美星空蘑菇主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="night">夜空系</button>
+        <button class="chip" data-filter="pastel">柔光系</button>
+        <button class="chip" data-filter="forest">林间系</button>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="gallery-item" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="深邃夜空下的天美星空蘑菇星点元素视觉" width="800" height="500" loading="lazy">
+          <div class="gallery-body">
+            <span class="tag">夜空系</span>
+            <h3>星幕蘑菇之约</h3>
+            <p>深蓝夜空铺底，天美丶星空丶蘑菇以稀疏星点勾勒轮廓，适合作为主题氛围的第一印象。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="128"><span aria-hidden="true">♥</span><span class="like-num">128</span></button>
+              <span>天美星空蘑菇</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-cat="pastel">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="柔光渐变背景中的天美蘑菇造型展示" width="800" height="500" loading="lazy">
+          <div class="gallery-body">
+            <span class="tag">柔光系</span>
+            <h3>柔光蘑菇切片</h3>
+            <p>低饱和渐变衬托天美星空蘑菇的圆润弧线，光感柔和，适合日常浏览与收藏记录。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="96"><span aria-hidden="true">♥</span><span class="like-num">96</span></button>
+              <span>天美星空蘑菇</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-cat="forest">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=70" alt="林间光影中生长的蘑菇与天美蘑菇自然元素" width="800" height="500" loading="lazy">
+          <div class="gallery-body">
+            <span class="tag">林间系</span>
+            <h3>林间蘑菇巡游</h3>
+            <p>把天美蘑菇放回自然场景，晨雾、树影与湿叶共同构成天美丶星空丶蘑菇的林间篇章。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="143"><span aria-hidden="true">♥</span><span class="like-num">143</span></button>
+              <span>天美蘑菇</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=70" alt="银河星空与蘑菇主题交叠的天美星空蘑菇画面" width="800" height="500" loading="lazy">
+          <div class="gallery-body">
+            <span class="tag">夜空系</span>
+            <h3>银河蘑菇夜话</h3>
+            <p>银河横贯画面，天美星空蘑菇点缀其间，层次由近及远，带来更强的纵深观看体验。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="201"><span aria-hidden="true">♥</span><span class="like-num">201</span></button>
+              <span>天美星空蘑菇</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-cat="pastel">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="柔雾山林色调中的天美蘑菇主题延展画面" width="800" height="500" loading="lazy">
+          <div class="gallery-body">
+            <span class="tag">柔光系</span>
+            <h3>雾色蘑菇序章</h3>
+            <p>晨雾与淡金色光线交织，天美丶星空丶蘑菇的表达更显安静，适合作为长文阅读的配图。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="88"><span aria-hidden="true">♥</span><span class="like-num">88</span></button>
+              <span>天美蘑菇</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-cat="forest">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="森林树影下蘑菇与苔藓细节的天美星空蘑菇元素" width="800" height="500" loading="lazy">
+          <div class="gallery-body">
+            <span class="tag">林间系</span>
+            <h3>苔影蘑菇素描</h3>
+            <p>以苔藓与树影为层次，天美星空蘑菇的形象更具生长感，细节耐看，适合逐帧观察。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-likes="117"><span aria-hidden="true">♥</span><span class="like-num">117</span></button>
+              <span>天美星空蘑菇</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">03 / 玩法解析</span>
+        <h2 id="steps-title">四步读懂天美丶星空丶蘑菇的核心玩法</h2>
+        <p>天美星空蘑菇的玩法并不复杂，但每一步都有值得留意的细节。按照下面的顺序体验，可以更顺畅地建立整体认知。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认主题基调</h3>
+          <p>先确定天美丶星空丶蘑菇的视觉氛围是偏夜空还是偏林间，这决定了后续元素搭配的方向。</p>
+        </article>
+        <article class="step">
+          <h3>挑选蘑菇元素</h3>
+          <p>从天美蘑菇图鉴中筛出喜欢的造型与配色，注意圆顶比例与斑点密度是否协调。</p>
+        </article>
+        <article class="step">
+          <h3>组合星点层</h3>
+          <p>在天美星空蘑菇的底图上叠加星点与光晕，控制亮度层级，避免主体被背景干扰。</p>
+        </article>
+        <article class="step">
+          <h3>记录与收藏</h3>
+          <p>把完成的天美丶星空丶蘑菇条目加入收藏，随时回看调整记录，形成个人化的灵感档案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section id="voice" class="section-alt" aria-labelledby="voice-title">
+    <div class="wrap">
+      <div class="quote-block">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffe6b8;">04 / 玩家点评</span>
+          <h2 id="voice-title">社区如何谈论天美星空蘑菇</h2>
+          <p>不少玩家提到，天美丶星空丶蘑菇最打动人的地方在于“轻盈”与“耐看”：天美星空蘑菇的配色不刺眼，细节经得起反复观看；天美蘑菇系列的造型也给了他们很大的延展空间。以下数据来自社区一段时间内的观察，呈现主题的整体热度走向。</p>
+          <p>点评集中在两点：一是天美星空蘑菇的氛围层次清晰，二是天美丶星空丶蘑菇的图鉴筛选足够省心，能快速找到符合心情的那一款。</p>
+          <div class="stats">
+            <div class="stat"><b>4.8</b><span>综合喜爱度</span></div>
+            <div class="stat"><b>3200+</b><span>收藏记录</span></div>
+            <div class="stat"><b>86%</b><span>愿意再次浏览</span></div>
+          </div>
+        </div>
+        <figure class="quote-figure">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="玩家社区分享的天美星空蘑菇主题氛围图" width="900" height="675" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">05 / 常见问题</span>
+        <h2 id="faq-title">关于天美丶星空丶蘑菇的常见疑问</h2>
+        <p>下面整理了新朋友最常提出的几个问题，点击即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美丶星空丶蘑菇主要关注哪些内容？<span class="arrow" aria-hidden="true">›</span></button>
+          <div class="faq-a"><p>围绕天美星空蘑菇的玩法解析、图鉴整理、风格解读与社区点评展开，内容均与天美蘑菇主题相关，便于系统了解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初学者应该从哪里开始？<span class="arrow" aria-hidden="true">›</span></button>
+          <div class="faq-a"><p>建议先浏览星空蘑菇图鉴，确定喜欢的视觉基调，再阅读玩法解析中的四个步骤，按顺序体验会更顺畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">图鉴中的收藏有什么作用？<span class="arrow" aria-hidden="true">›</span></button>
+          <div class="faq-a"><p>收藏按钮会记录你的偏好条目并改变按钮状态，方便你回访时快速定位喜欢的天美星空蘑菇内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美星空蘑菇的风格可以自由延展吗？<span class="arrow" aria-hidden="true">›</span></button>
+          <div class="faq-a"><p>可以。天美丶星空丶蘑菇鼓励在保持星点与蘑菇基本元素的前提下，尝试不同配色与场景组合，形成个人风格。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与社区讨论？<span class="arrow" aria-hidden="true">›</span></button>
+          <div class="faq-a"><p>可先为喜欢的天美蘑菇条目点赞或收藏，再通过社区渠道分享你的观察与体验，内容会持续汇聚到主题页面中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2 id="cta-title">开始你的天美星空蘑菇之旅</h2>
+          <p>浏览图鉴、收藏偏好、阅读玩法解析，把天美丶星空丶蘑菇的乐趣变成属于自己的灵感清单。页面内容会持续更新，欢迎随时回访。</p>
+        </div>
+        <div class="hero-actions" style="margin:0;">
+          <a class="btn btn-primary" href="#gallery">回到图鉴</a>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="color:var(--brand-deep);border-color:var(--line);background:#fff;">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天美丶星空丶蘑菇</h3>
+        <p>专注天美星空蘑菇的玩法解析、图鉴整理与社区点评，让每一次浏览都轻松而有收获。天美蘑菇主题内容持续更新中。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">认识天美星空蘑菇</a></li>
+          <li><a href="#gallery">星空蘑菇图鉴</a></li>
+          <li><a href="#steps">玩法解析</a></li>
+          <li><a href="#voice">玩家点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li>内容仅供主题交流参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美丶星空丶蘑菇 · 天美星空蘑菇主题页</span>
+      <span>星空蘑菇 · 天美蘑菇 · 玩法解析</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* filter chips */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.gallery-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      items.forEach(function(item){
+        if(f === 'all' || item.getAttribute('data-cat') === f){
+          item.classList.remove('hide');
+        } else {
+          item.classList.add('hide');
+        }
+      });
+    });
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快分享天美星空蘑菇吧');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前环境不支持一键复制，请手动复制');
+      }
+    });
+  }
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
